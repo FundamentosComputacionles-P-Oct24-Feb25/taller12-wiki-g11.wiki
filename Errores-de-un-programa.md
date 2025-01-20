@@ -1,5 +1,6 @@
 # Errores de un programa
-![image](https://github.com/user-attachments/assets/e88047da-3075-4f90-a3ea-5cb177dc4921)
+![image](https://github.com/user-attachments/assets/520d1d8a-b76c-4824-8811-bd777954f786)
+
 
 ## Jorge Granda 
 ## Dalton Flores
